@@ -11,3 +11,16 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.chart {
+  display: grid;
+  grid-auto-flow: column;
+}
+
+.chart-square {
+  height: 60px;
+  width: 60px;
+  border: 1px solid black;
+  text-align: center;
+  vertical-align: center;
+}
