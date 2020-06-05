@@ -8,7 +8,6 @@ export const ChartSquare = ({ rating, seasonNumber, episodeNumber }) => {
     gridRowEnd: seasonNumber + 1,
   };
 
-  console.log(style);
   return (
     <div className="chart-square" style={style}>
       {rating}

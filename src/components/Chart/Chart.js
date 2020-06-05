@@ -4,8 +4,6 @@ import _ from 'lodash';
 import { ChartSquare } from './ChartSquare';
 
 export const Chart = (props) => {
-  console.log(episodesData);
-
   const seriesData = episodesData.response;
   return (
     <div className="chart">
