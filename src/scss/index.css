@@ -15,12 +15,17 @@ code {
 .chart {
   display: grid;
   grid-auto-flow: column;
+  margin: 20px;
 }
 
+/* TODO: Make all borders the same pixels */
 .chart-square {
   height: 60px;
   width: 60px;
   border: 1px solid black;
-  text-align: center;
-  vertical-align: center;
+  line-height: 60px;
+}
+
+.season-labels {
+  line-height: 60px;
 }

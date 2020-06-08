@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Routes } from './Routes';
-import { getEpisodes } from '../../api/api';
 
 import '../../scss/App.css';
 
