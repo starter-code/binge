@@ -19,7 +19,7 @@ code {
 }
 
 /* TODO: Make all borders the same pixels */
-.chart-square {
+.episode-data-square {
   height: 60px;
   width: 60px;
   border: 1px solid black;

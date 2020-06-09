@@ -25,22 +25,22 @@ export const ChartSquare = ({ data, type }) => {
   };
 
   const chartSquareClassNames = classNameContext({
-    'chart-square': type === 'episodeData',
+    'episode-data-square': type === 'episodeData',
     'season-labels': type === 'seasonLabels',
     'episode-labels': type === 'episodeLabels',
   });
 
-  const chartData = (input) => {
+  const renderChartData = (inputType, inputData) => {
     let output = '';
-    switch (input) {
+    switch (inputType) {
       case 'episodeData':
-        output = rating;
+        output = inputData.rating;
         break;
       case 'seasonLabels':
-        output = seasonNumber;
+        output = inputData.season;
         break;
       case 'episodeLabels':
-        output = episodeNumber;
+        output = inputData.episode;
         break;
       default:
         throw new Error('Invalid Type');
@@ -50,7 +50,7 @@ export const ChartSquare = ({ data, type }) => {
 
   return (
     <div className={chartSquareClassNames} style={style}>
-      {chartData(type)}
+      {renderChartData(type, data)}
     </div>
   );
 };
