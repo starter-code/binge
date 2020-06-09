@@ -1,7 +1,8 @@
 import React from 'react';
 import classNameContext from 'classnames';
 
-export const ChartSquare = ({ rating, seasonNumber, episodeNumber, type }) => {
+export const ChartSquare = ({ data, type }) => {
+  const { rating, season: seasonNumber, episode: episodeNumber } = data;
   // TODO: create a more verbose hex decimal color scheme
   const getColor = (episodeRating) => {
     let color = 'white';
@@ -29,7 +30,7 @@ export const ChartSquare = ({ rating, seasonNumber, episodeNumber, type }) => {
     'episode-labels': type === 'episodeLabels',
   });
 
-  const text = (input) => {
+  const chartData = (input) => {
     let output = '';
     switch (input) {
       case 'episodeData':
@@ -49,7 +50,7 @@ export const ChartSquare = ({ rating, seasonNumber, episodeNumber, type }) => {
 
   return (
     <div className={chartSquareClassNames} style={style}>
-      {text(type)}
+      {chartData(type)}
     </div>
   );
 };
