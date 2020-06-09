@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import classNameContext from 'classnames';
 
 export const ChartSquare = ({ rating, seasonNumber, episodeNumber, type }) => {
@@ -22,8 +22,6 @@ export const ChartSquare = ({ rating, seasonNumber, episodeNumber, type }) => {
     gridRowEnd: seasonNumber + 1,
     backgroundColor: type === 'episodeData' && getColor(rating),
   };
-
-  console.log('type is:', type);
 
   const chartSquareClassNames = classNameContext({
     'chart-square': type === 'episodeData',

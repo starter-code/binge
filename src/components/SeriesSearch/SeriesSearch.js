@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import _ from 'lodash';
 import { getEpisodes } from '../../api/api';
-import { ChartSquare } from '../Chart/ChartSquare';
+import { Chart } from '../Chart/Chart';
 
 const SeriesSearch = (props) => {
   const [episodes, setEpisodes] = useState('');
@@ -21,14 +21,9 @@ const SeriesSearch = (props) => {
     _.each(data, (episodeData) => {
       if (episodeData.episode === 1 && episodeData.season === seasonCount) {
         const label = {
-          episode: 0,
-          id: '/title/tt1480055/',
-          season: seasonCount,
-          title: 'Winter Is Coming',
-          titleType: 'tvEpisode',
-          year: 2011,
-          rating: '0',
           type: 'seasonLabels',
+          season: seasonCount,
+          episode: 0,
         };
         seasonLabels.push(label);
         seasonCount++;
@@ -43,14 +38,11 @@ const SeriesSearch = (props) => {
     _.each(data, (episodeData) => {
       if (episodeData.episode > maxEpisodeCount) {
         const label = {
-          episode: episodeData.episode,
-          id: '/title/tt1480055/',
-          season: 999,
-          title: 'Winter Is Coming',
-          titleType: 'tvEpisode',
-          year: 2011,
-          rating: '0',
           type: 'episodeLabels',
+          episode: episodeData.episode,
+          id: episodeData.id,
+          title: episodeData.title,
+          season: 999, // placeholder number so episode label numbers are always on the bottom
         };
         episodeLabels.push(label);
         maxEpisodeCount++;
@@ -63,11 +55,10 @@ const SeriesSearch = (props) => {
     event.preventDefault();
     setEpisodes([]);
 
-    getEpisodes(searchValue).then(({ data: { response } }) => {
-      const seasonLabels = generateSeasonLabels(response);
-      const episodeLabels = generateEpisodeLabels(response);
-      setEpisodes([...response, ...seasonLabels, ...episodeLabels]);
-      console.log('episodes values are: ', [...response, ...episodeLabels]);
+    getEpisodes(searchValue).then(({ data: { results } }) => {
+      const seasonLabels = generateSeasonLabels(results);
+      const episodeLabels = generateEpisodeLabels(results);
+      setEpisodes([...results, ...seasonLabels, ...episodeLabels]);
     });
 
     resetInputValue();
@@ -86,21 +77,7 @@ const SeriesSearch = (props) => {
         />
         <input onClick={searchFunction} value="search" type="submit" />
       </form>
-      <div className="chart">
-        {_.map(seriesData, (data, index) => {
-          const { rating, episode, season, type = 'episodeData' } = data;
-          return (
-            <ChartSquare
-              key={index}
-              data={data}
-              rating={rating}
-              episodeNumber={episode}
-              seasonNumber={season}
-              type={type}
-            />
-          );
-        })}
-      </div>
+      <Chart props={seriesData} />
     </div>
   );
 };

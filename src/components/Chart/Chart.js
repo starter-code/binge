@@ -1,21 +1,19 @@
 import React from 'react';
-import episodesData from './got.json';
 import _ from 'lodash';
 import { ChartSquare } from './ChartSquare';
 
-export const Chart = (props) => {
-  const seriesData = episodesData.response;
+export const Chart = ({ props }) => {
   return (
     <div className="chart">
-      {_.map(seriesData, (data, index) => {
-        const { rating, episode, season } = data;
+      {_.map(props, (data, index) => {
+        const { rating, episode, season, type = 'episodeData' } = data;
         return (
           <ChartSquare
             key={index}
-            data={data}
             rating={rating}
-            episodeNumber={episode}
             seasonNumber={season}
+            episodeNumber={episode}
+            type={type}
           />
         );
       })}
