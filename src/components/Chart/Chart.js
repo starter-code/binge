@@ -1,5 +1,6 @@
-import React from 'react';
 import _ from 'lodash';
+import React from 'react';
+
 import { ChartSquare } from './ChartSquare';
 
 export const Chart = ({ data: chartInfo }) => {

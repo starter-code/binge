@@ -1,5 +1,5 @@
-import React from 'react';
 import classNameContext from 'classnames';
+import React from 'react';
 
 export const ChartSquare = ({ data, type }) => {
   const { rating, season: seasonNumber, episode: episodeNumber } = data;

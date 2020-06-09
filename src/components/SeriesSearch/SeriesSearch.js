@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
 import _ from 'lodash';
+import React, { useState } from 'react';
+
 import { getEpisodes } from '../../api/api';
 import { Chart } from '../Chart/Chart';
 
