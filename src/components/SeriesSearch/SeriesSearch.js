@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { getEpisodes } from '../../api/api';
 import { Chart } from '../Chart/Chart';
 
-const SeriesSearch = (props) => {
+const SeriesSearch = () => {
   const [chartInfo, setChartInfo] = useState([]);
   const [searchValue, setSearchValue] = useState('');
 
