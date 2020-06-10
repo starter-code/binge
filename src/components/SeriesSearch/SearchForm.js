@@ -1,13 +1,13 @@
 import React from 'react';
 
-export const SearchForm = ({ value, handleChange, handleSubmit }) => {
+export const SearchForm = ({ handleChange, handleSubmit, value }) => {
   return (
     <form className="searchForm">
       <input
-        value={value}
         onChange={handleChange}
         placeholder="Search Series Here"
         type="text"
+        value={value}
       />
       <input onClick={handleSubmit} value="search" type="submit" />
     </form>

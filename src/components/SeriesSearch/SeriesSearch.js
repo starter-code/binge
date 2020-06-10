@@ -88,9 +88,9 @@ const SeriesSearch = () => {
   return (
     <div className="">
       <SearchForm
-        value={searchValue}
         handleChange={handleSearchInputChange}
         handleSubmit={searchFunction}
+        value={searchValue}
       />
       <Chart data={chartInfo} />
     </div>
