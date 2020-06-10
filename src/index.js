@@ -1,6 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
-import './scss/index.css';
+import './scss/index.scss';
 import App from './components/App/App';
 import * as serviceWorker from './serviceWorker';
 import { HashRouter } from 'react-router-dom';
