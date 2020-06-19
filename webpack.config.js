@@ -8,7 +8,6 @@ module.exports = {
   entry: {
     main: './src/index.js',
   },
-  watch: true,
   module: {
     rules: [
       {
@@ -36,7 +35,7 @@ module.exports = {
     },
   },
   plugins: [
-    new webpack.HotModuleReplacementPlugin(),
+    // new webpack.HotModuleReplacementPlugin(),
     new HtmlWebpackPlugin({
       template: './public/index.html',
     }),
