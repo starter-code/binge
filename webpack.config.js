@@ -41,6 +41,7 @@ module.exports = {
       patterns: [{ from: 'public', to: './' }],
     }),
   ],
+  devtool: 'eval-source-map',
   devServer: {
     contentBase: path.join(__dirname, 'build'),
     open: true,
