@@ -1,4 +1,3 @@
-import { _ } from '../../utils';
 import React, { useState } from 'react';
 
 import { getEpisodes } from '../../api/api';
