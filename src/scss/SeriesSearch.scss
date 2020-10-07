@@ -14,11 +14,9 @@
 .search-results-overlay {
   position: absolute;
   left: 25vw;
-  background: gray;
-  border-color: black;
+  background: tomato;
   border-radius: 3px;
-  border: 1px solid;
-  border-top-width: 0;
+  border: none;
   width: 50vw;
 }
 
@@ -36,7 +34,13 @@
   }
 }
 
-.search-series-info {
+.search-series-suggestion:hover {
+  background-color: white;
+  cursor: pointer;
+}
+
+.series-search-info {
   display: flex;
   flex-direction: column;
+  align-self: center;
 }
