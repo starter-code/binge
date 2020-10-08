@@ -49,7 +49,6 @@ export const SeriesSearchForm = () => {
                   className="search-series-img"
                   alt="tv show poster image"
                   src={imageURL}
-                  width={50}
                 />
                 <div className="series-search-info">
                   <p className="search-series-title">

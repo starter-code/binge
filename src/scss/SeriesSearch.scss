@@ -14,7 +14,6 @@
 .search-results-overlay {
   position: absolute;
   left: 25vw;
-  background: tomato;
   border-radius: 3px;
   border: none;
   width: 50vw;
@@ -23,6 +22,16 @@
 .search-series-suggestion {
   display: flex;
   padding: 5px 10px 10px 10px;
+  &:nth-child(even) {
+    background: gray;
+  }
+  &:nth-child(odd) {
+    background: darkgray;
+  }
+  &:hover {
+    background: white;
+    cursor: pointer;
+  }
   & a {
     display: flex;
     text-decoration: none;
@@ -34,13 +43,12 @@
   }
 }
 
-.search-series-suggestion:hover {
-  background-color: white;
-  cursor: pointer;
-}
-
 .series-search-info {
   display: flex;
   flex-direction: column;
   align-self: center;
+}
+
+.search-series-img {
+  width: 50px;
 }
