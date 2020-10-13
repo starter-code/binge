@@ -1,9 +1,9 @@
 import React, { useEffect, useState, useContext } from 'react';
-import { getHighlyRatedEpisodes } from '../../api/api';
+import { AppContext } from '../../contexts/AppContext';
+import { TvPosterSkeleton } from '../Main/TvPosterSkeletonLoading';
 import { TVShowPoster } from '../Main/TvShowPoster';
 import { SeriesSearchForm } from '../SeriesSearch/SeriesSearchForm';
-import { AppContext } from '../../contexts/AppContext';
-import { Skeleton } from '../Main/SkeletonLoading';
+import { getHighlyRatedEpisodes } from '../../api/api';
 import { _ } from '../../utils';
 
 // http://localhost:8080/
@@ -33,7 +33,7 @@ export const HomePage = () => {
         {tvPosterData && !tvPosterData.length && (
           <React.Fragment>
             {[...Array(5)].map((item, index) => {
-              return <Skeleton key={index} />;
+              return <TvPosterSkeleton key={index} />;
             })}
           </React.Fragment>
         )}
