@@ -1,32 +1,40 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Skeleton } from '../../constants/SkeletonLoading';
+import classNames from 'classnames';
+import { _ } from '../../utils';
 
 export const TVShowPoster = ({ data }) => {
-  const [loading, setLoading] = useState(false);
+  const [tvPosterClassNames, setTvPosterClassNames] = useState([
+    'tv-show-poster-sm',
+  ]);
 
-  useEffect(() => {
-    setLoading(true);
+  const onLoad = () => {
+    const newTvPosterClassNames = _.without(tvPosterClassNames, ['hidden']);
+    setTvPosterClassNames(newTvPosterClassNames);
+  };
 
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 2000);
-
-    return () => clearTimeout(timer);
-  }, []);
+  const isHidden = tvPosterClassNames.includes('hidden');
 
   return (
-    <div>
-      {loading && <Skeleton />}
-      {!loading && (
-        <Link to={`chart/${data.titleID}`}>
+    <div
+      className={
+        tvPosterClassNames.includes('tv-show-poster-image--skeleton')
+          ? 'tv-show-poster--skeleton'
+          : ''
+      }
+    >
+      <Link to={`chart/${data.titleID}`}>
+        {isHidden ? (
+          <div className="tv-show-poster-image--skeleton"></div>
+        ) : (
           <img
             alt={`Poster Image of ${data.title}`}
-            className="tv-show-poster-sm"
+            className={classNames(...tvPosterClassNames)}
             src={data.imageURL}
+            onLoad={onLoad}
           ></img>
-        </Link>
-      )}
+        )}
+      </Link>
     </div>
   );
 };
