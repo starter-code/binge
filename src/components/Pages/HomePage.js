@@ -1,17 +1,16 @@
 import React, { useEffect, useState, useContext } from 'react';
-import { TvPosterSkeleton } from '../Main/TvPosterSkeletonLoading';
+import { TvShowPosterSkeleton } from '../Main/TvShowPosterSkeleton';
 import { TVShowPoster } from '../Main/TvShowPoster';
 import { SeriesSearchForm } from '../SeriesSearch/SeriesSearchForm';
 import { AppContext } from '../../contexts/AppContext';
 import { getHighlyRatedEpisodes } from '../../api/api';
+import { PREVIEW_SERIES_COUNT } from '../../constants/constants';
 import { _ } from '../../utils';
 
 // http://localhost:8080/
 export const HomePage = () => {
   const { setIsLoading } = useContext(AppContext);
   const [tvPosterData, setTvPosterData] = useState([]);
-
-  const PREVIEW_SERIES_COUNT = 5;
 
   const getData = () => {
     const response = getHighlyRatedEpisodes(PREVIEW_SERIES_COUNT);
@@ -35,7 +34,7 @@ export const HomePage = () => {
         {tvPosterData && !tvPosterData.length && (
           <React.Fragment>
             {[...Array(PREVIEW_SERIES_COUNT)].map((item, index) => {
-              return <TvPosterSkeleton key={index} />;
+              return <TvShowPosterSkeleton key={index} />;
             })}
           </React.Fragment>
         )}
