@@ -1,4 +1,4 @@
-import { _ } from '.';
+import { _ } from './_';
 import { CHART_SQUARE_TYPES } from 'src/constants';
 
 const {
