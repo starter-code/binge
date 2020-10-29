@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useContext } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import { Chart } from '../Chart/Chart';
 import { apiEndpoints } from 'apiEndpoints';
 import { AppContext } from '../../contexts/AppContext';
