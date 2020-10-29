@@ -1,6 +1,7 @@
 import classNameContext from 'classnames';
 import gradient from 'gradient-color';
 import React from 'react';
+
 import { CHART_SQUARE_TYPES, COLOR_GRADIENT } from 'src/constants';
 import { getColor } from 'src/utils';
 
