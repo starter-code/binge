@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react';
 import { apiEndpoints } from 'src/apiEndpoints';
 import { Chart } from '../Chart/Chart';
-import { AppContext } from '../../contexts/AppContext';
+import { AppContext } from 'src/contexts/AppContext';
 
 // http://localhost:8080/#/chart/tt5753856
 export const ChartPage = (props) => {
