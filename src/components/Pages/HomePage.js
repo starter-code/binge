@@ -4,7 +4,7 @@ import {
   getRandomShows,
 } from 'apiEndpoints';
 import { SeriesSearchForm } from 'components/SeriesSearch/SeriesSearchForm';
-import { TVShowPosterSection } from 'components/TVShowPoster/TVShowPosterSection';
+import { TvShowPosterSection } from 'components/TvShowPoster/TvShowPosterSection';
 import { AppContext } from 'contexts/AppContext';
 import { PREVIEW_SERIES_COUNT } from 'constants';
 import React, { useEffect, useState, useContext } from 'react';
@@ -45,9 +45,9 @@ export const HomePage = () => {
   return (
     <div className="home-page">
       <SeriesSearchForm />
-      <TVShowPosterSection data={state.topRated} heading="Top Rated TV Shows" />
-      <TVShowPosterSection data={state.recent} heading="Recently Searched" />
-      <TVShowPosterSection data={state.random} heading="Random" />
+      <TvShowPosterSection data={state.topRated} heading="Top Rated TV Shows" />
+      <TvShowPosterSection data={state.recent} heading="Recently Searched" />
+      <TvShowPosterSection data={state.random} heading="Random" />
     </div>
   );
 };

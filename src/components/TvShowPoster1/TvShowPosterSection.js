@@ -6,7 +6,7 @@ import { TVShowPoster } from './TvShowPoster';
 import { TvShowPosterSkeleton } from './TvShowPosterSkeleton';
 import { PREVIEW_SERIES_COUNT } from '../../constants/constants';
 
-export const TVShowPosterSection = ({ data, heading }) => {
+export const TvShowPosterSection = ({ data, heading }) => {
   return (
     <div>
       <h1>{heading}</h1>
@@ -26,7 +26,7 @@ export const TVShowPosterSection = ({ data, heading }) => {
   );
 };
 
-TVShowPosterSection.propTypes = {
+TvShowPosterSection.propTypes = {
   data: PropTypes.arrayOf(PropTypes.object),
   heading: PropTypes.string,
 };
