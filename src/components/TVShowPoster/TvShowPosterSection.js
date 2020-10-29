@@ -1,9 +1,9 @@
+import PropTypes from 'prop-types';
 import React from 'react';
+import { _ } from 'utils';
+
 import { TVShowPoster } from './TvShowPoster';
 import { TvShowPosterSkeleton } from './TvShowPosterSkeleton';
-import { _ } from 'utils';
-import PropTypes from 'prop-types';
-
 import { PREVIEW_SERIES_COUNT } from '../../constants/constants';
 
 export const TVShowPosterSection = ({ data, heading }) => {

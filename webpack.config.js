@@ -27,8 +27,11 @@ module.exports = {
   resolve: {
     extensions: ['*', '.js', '.jsx', '.scss'],
     alias: {
-      utils: path.resolve(__dirname, 'src/utils'),
       apiEndpoints: path.resolve(__dirname, 'src/api/apiEndpoints'),
+      components: path.resolve(__dirname, 'src/components'),
+      constants: path.resolve(__dirname, 'src/constants/constants'),
+      contexts: path.resolve(__dirname, 'src/contexts'),
+      utils: path.resolve(__dirname, 'src/utils'),
     },
   },
   output: {

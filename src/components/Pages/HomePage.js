@@ -3,13 +3,12 @@ import {
   getRecentlySearchedShows,
   getRandomShows,
 } from 'apiEndpoints';
+import { SeriesSearchForm } from 'components/SeriesSearch/SeriesSearchForm';
+import { TVShowPosterSection } from 'components/TVShowPoster/TVShowPosterSection';
+import { AppContext } from 'contexts/AppContext';
+import { PREVIEW_SERIES_COUNT } from 'constants';
 import React, { useEffect, useState, useContext } from 'react';
 import { _ } from 'utils';
-
-import { TVShowPosterSection } from '../TVShowPoster/TVShowPosterSection';
-import { SeriesSearchForm } from '../SeriesSearch/SeriesSearchForm';
-import { AppContext } from '../../contexts/AppContext';
-import { PREVIEW_SERIES_COUNT } from '../../constants/constants';
 
 // http://localhost:8080/
 export const HomePage = () => {
