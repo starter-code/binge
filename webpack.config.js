@@ -26,6 +26,10 @@ module.exports = {
   },
   resolve: {
     extensions: ['*', '.js', '.jsx', '.scss'],
+    alias: {
+      utils: path.resolve(__dirname, 'src/utils'),
+      apiEndpoints: path.resolve(__dirname, 'src/api/apiEndpoints'),
+    },
   },
   output: {
     filename: 'bundle.js',
