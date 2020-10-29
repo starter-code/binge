@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useState } from 'react';
+import { apiEndpoints } from 'src/apiEndpoints';
 import { Chart } from '../Chart/Chart';
-import { apiEndpoints } from 'apiEndpoints';
 import { AppContext } from '../../contexts/AppContext';
 
 // http://localhost:8080/#/chart/tt5753856

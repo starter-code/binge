@@ -1,5 +1,5 @@
 import { _ } from '.';
-import { CHART_SQUARE_TYPES } from 'constants';
+import { CHART_SQUARE_TYPES } from 'src/constants';
 
 const {
   EPISODE_DATA,

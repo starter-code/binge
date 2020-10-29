@@ -1,7 +1,7 @@
-import { getTitleMatches } from 'apiEndpoints';
 import React, { useContext, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { _ } from 'utils';
+import { getTitleMatches } from 'src/apiEndpoints';
+import { _ } from 'src/utils';
 
 import { AppContext } from '../../contexts/AppContext';
 

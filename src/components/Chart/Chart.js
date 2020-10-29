@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { _, generateSeasonsChart, generateYearsChart } from 'utils';
 
 import { ChartSquare } from './ChartSquare';
-import { CHART_TYPES } from 'constants';
+import { CHART_TYPES } from 'src/constants';
+import { _, generateSeasonsChart, generateYearsChart } from 'src/utils';
 
 const { SEASON, YEAR } = CHART_TYPES;
 

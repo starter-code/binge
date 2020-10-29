@@ -1,6 +1,6 @@
 import PropTypes from 'prop-types';
 import React from 'react';
-import { _ } from 'utils';
+import { _ } from 'src/utils';
 
 import { TVShowPoster } from './TvShowPoster';
 import { TvShowPosterSkeleton } from './TvShowPosterSkeleton';
