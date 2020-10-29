@@ -1,13 +1,13 @@
 import {
   getHighlyRatedShows,
-  getRecentlySearchedShows,
   getRandomShows,
+  getRecentlySearchedShows,
 } from 'apiEndpoints';
 import { SeriesSearchForm } from 'components/SeriesSearch/SeriesSearchForm';
 import { TvShowPosterSection } from 'components/TvShowPoster/TvShowPosterSection';
 import { AppContext } from 'contexts/AppContext';
 import { PREVIEW_SERIES_COUNT } from 'constants';
-import React, { useEffect, useState, useContext } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import { _ } from 'utils';
 
 // http://localhost:8080/

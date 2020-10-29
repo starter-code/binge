@@ -3,7 +3,7 @@ import gradient from 'gradient-color';
 import React from 'react';
 import { getColor } from 'utils';
 
-import { CHART_SQUARE_TYPES, COLOR_GRADIENT } from '../../constants/constants';
+import { CHART_SQUARE_TYPES, COLOR_GRADIENT } from 'constants';
 
 const {
   EPISODE_DATA,
