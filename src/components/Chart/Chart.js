@@ -1,6 +1,7 @@
 import PropTypes from 'prop-types';
 import React, { useState } from 'react';
 
+import { TEpisodeData } from 'prop-types.d.js';
 import { CHART_TYPES } from 'src/constants';
 import { _, generateSeasonsChart, generateYearsChart } from 'src/utils';
 
@@ -44,5 +45,5 @@ export const Chart = ({ data: chartInfo }) => {
 };
 
 Chart.propTypes = {
-  data: PropTypes.arrayOf(PropTypes.object),
+  data: PropTypes.arrayOf(TEpisodeData),
 };

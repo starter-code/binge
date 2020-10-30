@@ -23,5 +23,5 @@ export const AppProvider = ({ children }) => {
 };
 
 AppProvider.propTypes = {
-  children: PropTypes.object,
+  children: PropTypes.node,
 };
