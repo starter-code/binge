@@ -1,7 +1,6 @@
 import PropTypes from 'prop-types';
 import React from 'react';
 import { Link } from 'react-router-dom';
-// import { TMetaData } from '../../prop-types/prop-types.d';
 
 export const TVShowPoster = ({ data }) => {
   return (
