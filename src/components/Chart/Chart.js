@@ -1,3 +1,4 @@
+import PropTypes from 'prop-types';
 import React, { useState } from 'react';
 
 import { CHART_TYPES } from 'src/constants';
@@ -40,4 +41,8 @@ export const Chart = ({ data: chartInfo }) => {
       </div>
     </div>
   );
+};
+
+Chart.propTypes = {
+  data: PropTypes.arrayOf(PropTypes.object),
 };

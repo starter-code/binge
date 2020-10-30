@@ -1,3 +1,4 @@
+import PropTypes from 'prop-types';
 import React, { useContext, useEffect, useState } from 'react';
 
 import { apiEndpoints } from 'src/apiEndpoints';
@@ -30,4 +31,9 @@ export const ChartPage = (props) => {
       <Chart data={episodeData} />
     </div>
   );
+};
+
+ChartPage.propTypes = {
+  props: PropTypes.object,
+  match: PropTypes.object,
 };

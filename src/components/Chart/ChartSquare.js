@@ -1,5 +1,6 @@
 import classNameContext from 'classnames';
 import gradient from 'gradient-color';
+import PropTypes from 'prop-types';
 import React from 'react';
 
 import { CHART_SQUARE_TYPES, COLOR_GRADIENT } from 'src/constants';
@@ -67,4 +68,9 @@ export const ChartSquare = ({ data, type }) => {
       )}
     </div>
   );
+};
+
+ChartSquare.propTypes = {
+  data: PropTypes.object,
+  type: PropTypes.string,
 };
