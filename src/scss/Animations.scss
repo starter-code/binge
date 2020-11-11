@@ -17,3 +17,14 @@
     background-position: -180px 0;
   }
 }
+
+@keyframes hero-text-fade-in {
+  0% {
+    padding: 1em;
+    opacity: 0;
+  }
+  100% {
+    padding: 1em;
+    opacity: 1;
+  }
+}

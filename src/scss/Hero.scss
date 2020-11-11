@@ -1,0 +1,18 @@
+.hero {
+  align-items: baseline;
+  background-color: #005585;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+
+  .hero-text {
+    padding: 1em;
+    opacity: 0;
+
+    &.fading-in {
+      animation: hero-text-fade-in 1s ease-in-out forwards;
+    }
+  }
+}

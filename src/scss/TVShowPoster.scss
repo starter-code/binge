@@ -6,10 +6,16 @@
   width: auto;
   height: auto;
 }
+
 .tv-show-poster-sm {
   max-width: 200px;
   max-height: 250px;
   margin: 30px;
+  transition: 0.1s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
 }
 
 // Styling for Skeleton of TV Poster
