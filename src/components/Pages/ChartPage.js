@@ -6,11 +6,16 @@ import { AppContext } from 'src/contexts/AppContext';
 import { Header } from 'src/components/Main';
 
 import { Chart } from '../Chart/Chart';
+import { Sidebar } from '../Sidebar/Sidebar';
 
 // http://localhost:8080/#/chart/tt5753856
 export const ChartPage = ({ match }) => {
   const { setIsLoading } = useContext(AppContext);
-  const [data, setData] = useState({ episodeData: [], metaData: {} });
+  const [data, setData] = useState({
+    episodeData: [],
+    metaData: {},
+  });
+  const [sidebarData, setSidebarData] = useState(0);
   const { episodeData, metaData } = data;
 
   const getData = () => {
@@ -30,7 +35,8 @@ export const ChartPage = ({ match }) => {
     <div className="chart-page">
       <Header />
       <h2>{metaData.title}</h2>
-      <Chart data={episodeData} />
+      <Sidebar data={episodeData[sidebarData] || {}} />
+      <Chart data={episodeData} setSidebarData={setSidebarData} />
     </div>
   );
 };
