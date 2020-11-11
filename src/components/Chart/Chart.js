@@ -9,7 +9,12 @@ import { ChartSquare } from './ChartSquare';
 
 const { SEASON, YEAR } = CHART_TYPES;
 
-export const Chart = ({ data: chartInfo, setSidebarData }) => {
+export const Chart = ({
+  data: chartInfo,
+  setSidebarData,
+  isSidebarOpen,
+  setIsSidebarOpen,
+}) => {
   const [chartType, setChartType] = useState(SEASON);
 
   const onToggleChart = () => {
@@ -43,6 +48,9 @@ export const Chart = ({ data: chartInfo, setSidebarData }) => {
               type={type}
               data={data}
               onClick={() => {
+                if (isSidebarOpen === false) {
+                  setIsSidebarOpen(true);
+                }
                 setSidebarData(index);
               }}
             />
@@ -55,5 +63,7 @@ export const Chart = ({ data: chartInfo, setSidebarData }) => {
 
 Chart.propTypes = {
   data: PropTypes.arrayOf(TEpisodeData),
+  isSidebarOpen: PropTypes.bool,
   setSidebarData: PropTypes.func,
+  setIsSidebarOpen: PropTypes.func,
 };
