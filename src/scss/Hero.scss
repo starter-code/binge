@@ -9,10 +9,17 @@
 
   .hero-text {
     padding: 1em;
-    opacity: 0;
 
     &.fading-in {
-      animation: fading-in-hero-text 1s ease-in-out forwards;
+      animation: fading-in-hero-text 1s ease-in-out;
+    }
+
+    &.visible {
+      opacity: 1;
+    }
+
+    &.hidden {
+      opacity: 0;
     }
   }
 }
