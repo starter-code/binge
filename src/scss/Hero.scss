@@ -12,7 +12,7 @@
     opacity: 0;
 
     &.fading-in {
-      animation: hero-text-fade-in 1s ease-in-out forwards;
+      animation: fading-in-hero-text 1s ease-in-out forwards;
     }
   }
 }

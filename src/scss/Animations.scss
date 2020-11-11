@@ -9,7 +9,7 @@
   }
 }
 
-@keyframes skeleton-loading {
+@keyframes loading-tv-poster-skeleton {
   0% {
     background-position: 0 0;
   }
@@ -18,13 +18,11 @@
   }
 }
 
-@keyframes hero-text-fade-in {
+@keyframes fading-in-hero-text {
   0% {
-    padding: 1em;
     opacity: 0;
   }
   100% {
-    padding: 1em;
     opacity: 1;
   }
 }
