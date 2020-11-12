@@ -48,9 +48,7 @@ export const Chart = ({
               type={type}
               data={data}
               onClick={() => {
-                if (isSidebarOpen === false) {
-                  setIsSidebarOpen(true);
-                }
+                !isSidebarOpen && setIsSidebarOpen(true);
                 setSidebarData(index);
               }}
             />
