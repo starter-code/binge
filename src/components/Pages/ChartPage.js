@@ -18,7 +18,6 @@ export const ChartPage = ({ match }) => {
   const [sidebarData, setSidebarData] = useState(0);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
-  // Toggle Sidebar to open and close
   const toggleSidebar = () => {
     setIsSidebarOpen(!isSidebarOpen);
   };
