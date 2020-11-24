@@ -12,8 +12,10 @@
   }
 }
 
-.collapse-svg {
+.collapse-icon {
   width: 32px;
+  height: 32px;
+  fill: $white;
 
   &:hover {
     transform: scale(1.1);
@@ -21,7 +23,9 @@
 }
 
 .collapse-button:disabled {
-  .collapse-svg {
+  cursor: auto;
+
+  .collapse-icon {
     opacity: 0.5;
 
     &:hover {

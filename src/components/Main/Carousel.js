@@ -28,9 +28,6 @@ export const Carousel = ({ Component, data }) => {
   const isPreviousDisabled = startIndex - 4 < 0;
   const isNextDisabled = endIndex + 4 > data.length;
 
-  console.log('!!! isPreviousDisabled', isPreviousDisabled, startIndex);
-  console.log('!!! isNextDisabled', isNextDisabled, endIndex, data.length);
-
   return (
     <section className="carousel">
       <div>
