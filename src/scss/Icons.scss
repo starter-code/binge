@@ -1,6 +1,6 @@
-.octicon {
+.octicon-icon {
   border-radius: 0.5rem;
-  background-color: #ffffff;
+  background-color: $white;
   margin: 0.5rem;
   padding: 0.25rem;
   vertical-align: middle;
@@ -8,7 +8,7 @@
   width: 1rem;
 
   &:hover {
-    background-color: #cccccc;
+    background-color: $light-grey;
   }
 }
 
@@ -28,4 +28,22 @@
       transform: scale(1);
     }
   }
+}
+
+.next-icon {
+  padding-top: 3px;
+  padding-left: 3px;
+
+  & path {
+    fill: $dark-blue;
+  }
+}
+
+.next-button {
+  @include next-button;
+}
+
+.previous-button {
+  transform: rotate(180deg);
+  @include next-button;
 }
