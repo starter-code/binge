@@ -13,9 +13,6 @@ export const Sidebar = ({ data, onToggleSidebar, isSidebarOpen }) => {
     'sidebar-closed': !isSidebarOpen,
   });
 
-  console.log('data value is:', data);
-
-  // TODO: Rip an episode synopsis out to pass to sidebar
   return (
     <div className={sidebarClassNames}>
       <div className="sidebar-collapse-container">
